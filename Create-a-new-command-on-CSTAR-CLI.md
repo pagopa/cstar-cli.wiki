@@ -3,10 +3,11 @@
 src
 ├── cstar-cli
 │   ├── cstar
-│   │   ├── bpd
-│   │   ├── rtd
-│   │   └── tae
-│   │   └── mycmd
+│   │   ├── cli
+│   │   │   ├── bpd
+│   │   │   ├── rtd
+│   │   │   ├── tae
+│   │   │   └── mycmd
 ```
 
 2. Add in `src/cstar-cli/setup.py` your command (short) in packages.
